@@ -1,1 +1,1 @@
-{"version":null,"sha256":null,"release_notes":""}
+{"version":"1.4.0","sha256":"e085127cfb840f6b593b069e8dbdd26b2fec13e60102311a0b923a8cd3bb0b3f","release_notes":"Adds in-app update checks and improves saved-server loading and recovery."}
