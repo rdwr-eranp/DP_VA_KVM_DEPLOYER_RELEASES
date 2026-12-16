@@ -1,5 +1,1 @@
-{
-  "version": "1.4.3",
-  "sha256": "219fe6c10f6c91ccdd1e2e7907569f77a2cdac3293c5e59ac5118ceae9067830",
-  "release_notes": "In-app updates no longer use PowerShell. Install and restart now saves the verified new version next to the current app (DPVA-Deployer-<version>.exe), starts it directly and reloads the page; the previous version is kept and restarts automatically if the new one does not start. Users on 1.4.2 or earlier must install this release manually once."
-}
+{"version":"1.5.0","sha256":"8e69594b3b863c225d16afda62467181d86f3267ffc9c82a30dd9067296222fa","release_notes":"Installer ISO deployment: upload a local ISO or attach one already on the KVM host. The DefensePro VA package is still required; finish installation on the serial console."}
