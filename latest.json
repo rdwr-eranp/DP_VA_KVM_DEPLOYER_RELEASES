@@ -1,1 +1,1 @@
-{"version":"1.4.1","sha256":"5c0d515372c4b990a55f6a79e66e201140811120b16cb320cf5c3de6a551bdfb","release_notes":"Fixes Delete (and disk renaming) for DefensePro VAs renamed without renaming their disks."}
+{"version":"1.4.2","sha256":"5d33a7bf4ecb98e5901ea1777bdc36e72f98d5925ae79d454625eefe751788c2","release_notes":"Fixes in-app updates (\"The Windows update helper could not be started\") and Delete for renamed DefensePro VAs."}
