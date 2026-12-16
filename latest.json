@@ -1,1 +1,5 @@
-{"version":"1.4.2","sha256":"5d33a7bf4ecb98e5901ea1777bdc36e72f98d5925ae79d454625eefe751788c2","release_notes":"Fixes in-app updates (\"The Windows update helper could not be started\") and Delete for renamed DefensePro VAs."}
+{
+  "version": "1.4.3",
+  "sha256": "219fe6c10f6c91ccdd1e2e7907569f77a2cdac3293c5e59ac5118ceae9067830",
+  "release_notes": "In-app updates no longer use PowerShell. Install and restart now saves the verified new version next to the current app (DPVA-Deployer-<version>.exe), starts it directly and reloads the page; the previous version is kept and restarts automatically if the new one does not start. Users on 1.4.2 or earlier must install this release manually once."
+}
