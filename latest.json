@@ -1,1 +1,1 @@
-{"version":"1.5.0","sha256":"8e69594b3b863c225d16afda62467181d86f3267ffc9c82a30dd9067296222fa","release_notes":"Installer ISO deployment: upload a local ISO or attach one already on the KVM host. The DefensePro VA package is still required; finish installation on the serial console."}
+{"version":"1.5.1","sha256":"f75bed79c430cb719337d11560cfbf15ced139349fdf8e5fbe0041bf5ad7f2fa","release_notes":"ISO deployment: create initial configuration in the wizard or supply existing XML/media; keep your selected bridge when dp_mng2 is already in use."}
