@@ -1,1 +1,1 @@
-{"version":"1.5.1","sha256":"f75bed79c430cb719337d11560cfbf15ced139349fdf8e5fbe0041bf5ad7f2fa","release_notes":"ISO deployment: create initial configuration in the wizard or supply existing XML/media; keep your selected bridge when dp_mng2 is already in use."}
+{"version":"1.5.2","sha256":"7856aee13d9f6f02fef827c0047add43caacd59c2969372c36ac111e71133dbf","release_notes":"Use Switch to disk boot after ISO installation. The product ISO is ejected without removing the initial-configuration ISO or restarting the VM."}
