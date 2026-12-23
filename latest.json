@@ -1,1 +1,1 @@
-{"version":"1.6.0","sha256":"46c7c7105bca3a040beffc1271c06f3b7548dfc4f007ba454f4989655f901d29","release_notes":"New per-DefensePro-VA Network view: map connected VMs, bridges and physical uplinks, with setup checks and a network topology demo."}
+{"version":"1.7.0","sha256":"09213949d25b0ff1ad4838bae25798208cc1afc5287beee1c668e23a6f4285e6","release_notes":"Utilization view (host CPU heatmap, memory, hugepages, storage, NIC rates, allocation, per-VM CPU/RSS/vNIC/disk with history) and VM list filters (DP VA, running, shut off, name)."}
