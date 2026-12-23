@@ -1,1 +1,1 @@
-{"version":"1.5.2","sha256":"7856aee13d9f6f02fef827c0047add43caacd59c2969372c36ac111e71133dbf","release_notes":"Use Switch to disk boot after ISO installation. The product ISO is ejected without removing the initial-configuration ISO or restarting the VM."}
+{"version":"1.6.0","sha256":"46c7c7105bca3a040beffc1271c06f3b7548dfc4f007ba454f4989655f901d29","release_notes":"New per-DefensePro-VA Network view: map connected VMs, bridges and physical uplinks, with setup checks and a network topology demo."}
